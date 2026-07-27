@@ -106,7 +106,7 @@ function App() {
     <main className="app">
       <h1>Intern Ledger</h1>
 
-      <form className="expense-form" onSubmit={handleSubmit}>
+      <form className="expense-form" onSubmit={handleSubmit} noValidate>
         <input
           type="text"
           value={description}
